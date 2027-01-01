@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="stalkerrampage"
+version="1.0.0"
+displayName="The Stalker Rampage"
+description="Un hombre palido te persigue."
