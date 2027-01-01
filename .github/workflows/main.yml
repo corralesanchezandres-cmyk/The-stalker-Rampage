@@ -13,7 +13,8 @@ jobs:
         with:
           gradle-version: "8.8"
       - run: gradle build --no-daemon
+        working-directory: TheStalkerRampage
       - uses: actions/upload-artifact@v4
         with:
           name: mod
-          path: build/libs/*.jar
+          path: TheStalkerRampage/build/libs/*.jar
